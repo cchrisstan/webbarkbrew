@@ -1,0 +1,370 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Area &amp; Rules — Bark &amp; Brew Café</title>
+  <meta name="description" content="Explore Bark &amp; Brew Café&#39;s dog-friendly indoor lounge, fenced garden patio, and house rules for owners and visitors.">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'neapolitan-chocolate': '#4B2E2B',
+        'neapolitan-vanilla': '#F6EBD9',
+        'neapolitan-strawberry': '#F2A7B8',
+        'on-neapolitan-strawberry': '#4B2E2B',
+        'light-primary': '#331917',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#4B2E2B',
+        'light-on-primary-container': '#FFEDEA',
+        'light-secondary': '#884C5C',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FEB2C3',
+        'light-on-secondary-container': '#4B2E2B',
+        'light-tertiary': '#0C241D',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#223A32',
+        'light-on-tertiary-container': '#DBF7EB',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F1',
+        'light-on-background': '#201B10',
+        'light-surface': '#FFF8F1',
+        'light-surface-dim': '#E3D9C7',
+        'light-surface-bright': '#FFF8F1',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FDF2E0',
+        'light-surface-container': '#F8EDDB',
+        'light-surface-container-high': '#F2E7D5',
+        'light-surface-container-highest': '#ECE1CF',
+        'light-on-surface': '#201B10',
+        'light-surface-variant': '#F1DEDC',
+        'light-on-surface-variant': '#504443',
+        'light-outline': '#827472',
+        'light-outline-variant': '#D4C3C0',
+        'light-inverse-surface': '#353024',
+        'light-inverse-on-surface': '#FBEFDD',
+        'light-inverse-primary': '#E8BCB7',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '14px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Boogaloo"', 'sans-serif'],
+        'headline': ['"Boogaloo"', 'sans-serif'],
+        'title': ['"Capriola"', 'sans-serif'],
+        'body': ['"Capriola"', 'sans-serif'],
+        'label': ['"Capriola"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Boogaloo&amp;family=Capriola&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="min-h-[1024px] flex flex-col bg-light-surface text-light-on-surface font-body" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Sticky Navbar (Shell Parity) -->
+  <header class="sticky top-0 z-40 bg-neapolitan-vanilla border-b-2 border-neapolitan-chocolate">
+    <div class="max-w-6xl mx-auto px-page-margin md:px-gutter-xl py-3 flex items-center justify-between gap-gutter-md">
+      <a href="../landing-page/LandingPage.html" class="flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neapolitan-chocolate rounded-sm">
+        <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-neapolitan-strawberry border-2 border-neapolitan-chocolate text-neapolitan-chocolate" aria-hidden="true">
+          <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;">pets</span>
+        </span>
+        <span class="font-display text-headline-md text-neapolitan-chocolate leading-none">Bark &amp; Brew</span>
+      </a>
+
+      <nav aria-label="Main navigation" class="hidden lg:flex items-center gap-gutter-lg">
+  <a href="index.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-neapolitan-chocolate transition-colors duration-state-change ease-state-change">
+    <span data-design-text-token="label-lg">Home</span>
+  </a>
+  <a href="menu.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-neapolitan-chocolate transition-colors duration-state-change ease-state-change">
+    <span data-design-text-token="label-lg">Menu</span>
+  </a>
+  <a href="dog-rules.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-neapolitan-chocolate transition-colors duration-state-change ease-state-change">
+    <span data-design-text-token="label-lg">Area &amp; Rules</span>
+  </a>
+  <a href="about.html" aria-current="page" class="font-label text-label-lg text-neapolitan-chocolate underline decoration-2 underline-offset-4">
+    <span data-design-text-token="label-lg">About</span>
+  </a>
+  <a href="contact.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-neapolitan-chocolate transition-colors duration-state-change ease-state-change">
+    <span data-design-text-token="label-lg">Contact</span>
+  </a>
+  <a href="contact.html" data-component-id="button-primary" ...>
+    <span data-design-text-token="label-lg">Visit Us</span>
+  </a>
+</nav>
+
+      <!-- Mobile Menu Toggle -->
+      <button id="mobile-menu-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav" class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface-container-lowest text-neapolitan-chocolate border-2 border-neapolitan-chocolate transition-colors duration-state-change ease-state-change hover:bg-neapolitan-strawberry focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neapolitan-chocolate">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+      </button>
+    </div>
+
+    <!-- Mobile Nav Drawer -->
+    <div id="mobile-nav" class="hidden lg:hidden border-t-2 border-neapolitan-chocolate bg-light-surface-container-low px-page-margin py-gutter-md">
+      <nav class="flex flex-col gap-gutter-sm" aria-label="Mobile navigation">
+        <a href="../landing-page/LandingPage.html" class="font-label text-label-lg text-neapolitan-chocolate py-2 px-3 rounded-md hover:bg-light-surface-container">
+          <span data-design-text-token="label-lg">Home</span>
+        </a>
+        <a href="../menu/Menu.html" class="font-label text-label-lg text-neapolitan-chocolate py-2 px-3 rounded-md hover:bg-light-surface-container">
+          <span data-design-text-token="label-lg">Menu</span>
+        </a>
+        <a href="DogRules.html" aria-current="page" class="font-label text-label-lg text-neapolitan-chocolate py-2 px-3 rounded-md bg-neapolitan-strawberry border border-neapolitan-chocolate">
+          <span data-design-text-token="label-lg">Area &amp; Rules</span>
+        </a>
+        <a href="../about/About.html" class="font-label text-label-lg text-neapolitan-chocolate py-2 px-3 rounded-md hover:bg-light-surface-container">
+          <span data-design-text-token="label-lg">About</span>
+        </a>
+        <a href="../contact/Contact.html" class="font-label text-label-lg text-neapolitan-chocolate py-2 px-3 rounded-md hover:bg-light-surface-container">
+          <span data-design-text-token="label-lg">Contact</span>
+        </a>
+        <a href="../contact/Contact.html" class="font-label text-label-lg text-light-on-primary-container py-2.5 px-3 rounded-full bg-light-primary-container text-center border-2 border-neapolitan-chocolate">
+          <span data-design-text-token="label-lg">Visit Us</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1">
+
+    <!-- Area & Rules Hero -->
+    <section class="bg-neapolitan-vanilla border-b-2 border-neapolitan-chocolate">
+      <div class="max-w-6xl mx-auto px-page-margin md:px-gutter-xl py-gutter-lg md:py-section">
+        <div class="grid grid-cols-1 lg:grid-cols-12 items-center gap-gutter-lg md:gap-gutter-xl">
+          <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+            <div>
+              <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs rounded-full bg-neapolitan-strawberry text-on-neapolitan-strawberry px-3 py-1 font-label text-label-sm border border-neapolitan-chocolate">
+                <span class="material-symbols-outlined text-label-sm" aria-hidden="true">verified_user</span>
+                <span data-design-text-token="label-sm">Safe &amp; Cozy for Every Guest</span>
+              </span>
+            </div>
+
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-neapolitan-chocolate text-balance">
+              Thoughtful Spaces, Happy Paws.
+            </h1>
+
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-md md:text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+              Every corner of Bark &amp; Brew is designed so dogs and humans relax safely together—from anti-slip indoor lounges to our shaded garden patio.
+            </p>
+          </div>
+
+          <div class="lg:col-span-6">
+            <div class="rounded-xl bg-neapolitan-chocolate p-gutter-sm border-2 border-neapolitan-chocolate">
+              <div class="rounded-lg bg-neapolitan-strawberry p-gutter-xs">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBlJ-3Mw1zdnOh6E6o4IBqIrsMUwzsnQrzN4l_5Ww0xbxNs9oJxxdqa_kC-fNxENM4bY1PB7Kzc4uetlHmSdCGvIq_J43MoWkhMraz8HzYaDv-ZPKNuvgpW4_wTqdo-4FEwHUwxPsjszl-w-Q-zSRZ3_8hy6zJKrudU-krQtvRFk2VmmA5r6WeCkpVsrTuEDghLHSDWdIMXQJWVNFxYaOFJRDgY08MRs1i5lsj6B2_YPMXW2lrC6QsztbxZHH4eoQ8Q5Q" alt="Well-behaved corgi wearing a pastel pink harness resting calmly on a leash at Bark &amp; Brew Café" class="w-full aspect-[4/3] object-cover rounded-md">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Neapolitan 3-Layer Ribbon -->
+      <div class="grid grid-cols-3 h-3" aria-hidden="true">
+        <div class="bg-neapolitan-chocolate"></div>
+        <div class="bg-neapolitan-vanilla"></div>
+        <div class="bg-neapolitan-strawberry"></div>
+      </div>
+    </section>
+
+    <!-- House Rules Grid -->
+    <section class="bg-light-surface py-gutter-xl md:py-section">
+      <div class="max-w-6xl mx-auto px-page-margin md:px-gutter-xl flex flex-col gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-neapolitan-chocolate">
+            Dog-Friendly House Rules
+          </h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-prose text-pretty">
+            A few simple guidelines help keep our café calm, clean, and enjoyable for all guests.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 items-stretch gap-gutter-lg">
+          <article class="flex items-start gap-gutter-md rounded-lg bg-light-surface-container-lowest border-2 border-light-outline-variant p-gutter-lg h-full">
+            <span class="inline-flex items-center justify-center w-12 h-12 shrink-0 rounded-full bg-neapolitan-strawberry text-neapolitan-chocolate border-2 border-neapolitan-chocolate" aria-hidden="true">
+              <span class="material-symbols-outlined text-title-lg">pets</span>
+            </span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-neapolitan-chocolate">Leashes in Shared Areas</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                Keep dogs on a comfortable leash indoors. Off-leash play is welcome inside the fenced garden zone when supervised.
+              </p>
+            </div>
+          </article>
+
+          <article class="flex items-start gap-gutter-md rounded-lg bg-light-surface-container-lowest border-2 border-light-outline-variant p-gutter-lg h-full">
+            <span class="inline-flex items-center justify-center w-12 h-12 shrink-0 rounded-full bg-neapolitan-vanilla text-neapolitan-chocolate border-2 border-neapolitan-chocolate" aria-hidden="true">
+              <span class="material-symbols-outlined text-title-lg">vaccines</span>
+            </span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-neapolitan-chocolate">Healthy &amp; Vaccinated</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                Visiting dogs should be up to date on core vaccinations, flea-free, and feeling well on the day of your visit.
+              </p>
+            </div>
+          </article>
+
+          <article class="flex items-start gap-gutter-md rounded-lg bg-light-surface-container-lowest border-2 border-light-outline-variant p-gutter-lg h-full">
+            <span class="inline-flex items-center justify-center w-12 h-12 shrink-0 rounded-full bg-light-primary-container text-light-on-primary-container border-2 border-neapolitan-chocolate" aria-hidden="true">
+              <span class="material-symbols-outlined text-title-lg">cleaning_services</span>
+            </span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-neapolitan-chocolate">Cleanliness &amp; Waste Bags</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                Complimentary waste bags and paw-wipe stations are available at every entrance—just ask our team if you need a hand.
+              </p>
+            </div>
+          </article>
+
+          <article class="flex items-start gap-gutter-md rounded-lg bg-light-surface-container-lowest border-2 border-light-outline-variant p-gutter-lg h-full">
+            <span class="inline-flex items-center justify-center w-12 h-12 shrink-0 rounded-full bg-neapolitan-strawberry text-neapolitan-chocolate border-2 border-neapolitan-chocolate" aria-hidden="true">
+              <span class="material-symbols-outlined text-title-lg">favorite</span>
+            </span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-neapolitan-chocolate">No Dog? Still Welcome!</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                You do not need to own a dog to visit Bark &amp; Brew. Always ask an owner before petting or offering a treat.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Facilities Highlight -->
+    <section class="bg-light-surface-container-low border-t-2 border-neapolitan-chocolate py-gutter-xl md:py-section">
+      <div class="max-w-6xl mx-auto px-page-margin md:px-gutter-xl grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-center">
+        <div class="rounded-xl overflow-hidden border-2 border-neapolitan-chocolate bg-light-surface-container-lowest">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCEbqNV4gzyLYyQeX7U8JRPz_C_hjPKk5HyanGwd2Z1BiIKWbQiJkE1sulQKCmM761GOw70ozQKkndGnvP9VmWWUfgZfGpcMXYOxQH2122E-vP-3Go3zd-dzpx0ni7wztJxovpYXZ_QmVk8O3T4LtPvpJtgUoL1ApNBW5Q25ltlTurIWnLclgPFDYE0gyRwtXcpKkd0XTB5356bWdjEE36NpJR0_SXTbUeHhMQms6cRpiT7DLcmgKyIMQ" alt="Shaded outdoor patio with water bowls for dogs" class="w-full aspect-[4/3] object-cover">
+        </div>
+        <div class="flex flex-col gap-gutter-md">
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-neapolitan-chocolate">
+            Fenced Garden Patio &amp; Water Stations
+          </h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+            Our shaded outdoor patio features double-gated entry, fresh stainless water bowls refilled hourly, and wide table spacing so nervous or playful pups have room to settle.
+          </p>
+          <div>
+            <a href="../contact/Contact.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm rounded-full bg-light-primary-container text-light-on-primary-container px-gutter-lg py-3 font-label text-label-lg border-2 border-neapolitan-chocolate transition-transform duration-state-change ease-state-change hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neapolitan-chocolate">
+              <span data-design-text-token="label-lg">Plan Your Visit</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Shared Footer (Shell Parity) -->
+  <footer class="bg-neapolitan-chocolate text-light-on-primary-container border-t-2 border-neapolitan-chocolate">
+    <div class="max-w-6xl mx-auto px-page-margin md:px-gutter-xl py-gutter-xl">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg pb-gutter-lg border-b border-light-outline">
+        <div class="flex flex-col gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-neapolitan-strawberry text-neapolitan-chocolate" aria-hidden="true">
+              <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;">pets</span>
+            </span>
+            <span class="font-display text-headline-md text-neapolitan-vanilla">Bark &amp; Brew Café</span>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary-container text-pretty">
+            A Neapolitan-inspired dog-friendly café to sip easy and spend joyful time with your dog.
+          </p>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <h4 data-design-text-token="title-md" class="font-title text-title-md text-neapolitan-strawberry">Pages</h4>
+          <nav class="flex flex-col gap-gutter-xs" aria-label="Footer navigation">
+            <a href="../landing-page/LandingPage.html" class="font-body text-body-md text-neapolitan-vanilla hover:underline">Home</a>
+            <a href="../menu/Menu.html" class="font-body text-body-md text-neapolitan-vanilla hover:underline">Menu</a>
+            <a href="DogRules.html" class="font-body text-body-md text-neapolitan-vanilla hover:underline">Area &amp; Rules</a>
+            <a href="../about/About.html" class="font-body text-body-md text-neapolitan-vanilla hover:underline">About</a>
+            <a href="../contact/Contact.html" class="font-body text-body-md text-neapolitan-vanilla hover:underline">Contact</a>
+          </nav>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <h4 data-design-text-token="title-md" class="font-title text-title-md text-neapolitan-strawberry">Contact &amp; Hours</h4>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-neapolitan-vanilla">Jl. Kemang Selatan No. 28, South Jakarta</p>
+          <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-neapolitan-vanilla">08:00 – 21:00 WIB · +62 812-3456-7890</p>
+        </div>
+      </div>
+
+      <div class="pt-gutter-md flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+        <p data-design-text-token="label-sm" class="font-label text-label-sm text-neapolitan-vanilla">
+          © 2026 Bark &amp; Brew Café. Crafted with love for dog lovers.
+        </p>
+        <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-neapolitan-strawberry">
+          #SipEasyTailsWagging
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('mobile-menu-btn');
+      var nav = document.getElementById('mobile-nav');
+      if (btn && nav) {
+        btn.addEventListener('click', function () {
+          var isHidden = nav.classList.contains('hidden');
+          nav.classList.toggle('hidden');
+          btn.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
